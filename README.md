@@ -1,9 +1,6 @@
-Check out my [blog](https://pr4-kp.github.io/)!
+[Blog](https://pr4-kp.github.io/)
 
 [Codeforces](https://codeforces.com/profile/pramana)
-
-## Programming languages
-[![My Langs](https://skillicons.dev/icons?i=python,latex,julia,matlab,java)](https://skillicons.dev)
 
 <!---
 PramanaSaldin/PramanaSaldin is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
